@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julia McKay | GIS &amp; Environmental Science</title>
+<meta name="description" content="Portfolio of Julia McKay: GIS, remote sensing, and natural resources field research.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f2f5ef;
+  --ink:#16302f;
+  --lake:#1f5f6b;
+  --soil:#7a4f2d;
+  --lichen:#a9b77c;
+  --line:#c9d3c3;
+  --serif:"Newsreader",Georgia,serif;
+  --sans:"Instrument Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--paper);color:var(--ink);font:1.0625rem/1.65 var(--sans)}
+a{color:var(--lake)}
+a:focus-visible{outline:3px solid var(--soil);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+
+/* nav */
+header.nav{position:sticky;top:0;background:rgba(242,245,239,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
+header.nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:.8rem;padding-bottom:.8rem}
+.nav a{text-decoration:none;color:var(--ink);font-weight:500}
+.nav ul{display:flex;gap:1.5rem;list-style:none;padding:0}
+.nav ul a{font-size:.95rem}
+.nav ul a:hover{color:var(--lake)}
+
+/* hero with contour lines */
+.hero{position:relative;overflow:hidden;background:var(--ink);color:var(--paper);padding:6rem 0 5rem}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+.hero .wrap{position:relative}
+.hero h1{font:600 clamp(3rem,9vw,6.5rem)/1 var(--serif);letter-spacing:-.02em}
+.hero p.role{font:italic 400 clamp(1.25rem,3vw,1.75rem)/1.4 var(--serif);color:var(--lichen);margin-top:1rem}
+.hero p.lede{max-width:36rem;margin-top:1.5rem;color:#d7e0d3}
+
+h2.section{font:600 2rem/1.2 var(--serif);margin-bottom:1.5rem}
+section{padding:4.5rem 0;border-bottom:1px solid var(--line)}
+
+/* about */
+.about-grid{display:grid;gap:2.5rem;grid-template-columns:1fr}
+@media(min-width:52rem){.about-grid{grid-template-columns:1.4fr 1fr}}
+.about-grid p+p{margin-top:1rem}
+.about-grid h3{font:600 1.15rem var(--serif);color:var(--soil);margin-bottom:.35rem}
+dl.skills dt{font-weight:600;margin-top:1rem}
+dl.skills dt:first-child{margin-top:0}
+dl.skills dd{color:#3b514f;font-size:.98rem}
+
+/* projects */
+.project{display:grid;gap:1.5rem;margin-bottom:3.5rem;grid-template-columns:1fr}
+.project:last-child{margin-bottom:0}
+@media(min-width:52rem){
+  .project{grid-template-columns:1.1fr 1fr;align-items:center;gap:2.5rem}
+  .project:nth-child(even) .shot{order:2}
+}
+.shot{aspect-ratio:4/3;border-radius:2px;overflow:hidden;border:1px solid var(--line);
+  background:repeating-radial-gradient(circle at 30% 40%,#e4eadd 0 10px,#d6dfce 10px 12px)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.project h3{font:600 1.5rem/1.25 var(--serif);margin-bottom:.75rem}
+.project p{color:#2f4543}
+.tags{list-style:none;padding:0;margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem}
+.tags li{font-size:.85rem;padding:.15rem .7rem;border:1px solid var(--lake);border-radius:999px;color:var(--lake)}
+
+/* contact */
+.contact a.mail{font:600 clamp(1.4rem,4vw,2.2rem) var(--serif);word-break:break-all}
+.contact ul{list-style:none;padding:0;margin-top:1.25rem;display:flex;gap:1.5rem;flex-wrap:wrap}
+footer{padding:2rem 0;font-size:.9rem;color:#4b6260}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top">Julia McKay</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <!-- decorative contour lines -->
+    <svg viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#a9b77c" stroke-width="1">
+      <path d="M-50 380C150 300 280 420 480 340S800 220 1000 300 1180 260 1260 220"/>
+      <path d="M-50 340C150 260 280 380 480 300S800 180 1000 260 1180 220 1260 180"/>
+      <path d="M-50 300C150 220 280 340 480 260S800 140 1000 220 1180 180 1260 140"/>
+      <path d="M-50 260C150 180 280 300 480 220S800 100 1000 180 1180 140 1260 100"/>
+      <path d="M-50 220C150 140 280 260 480 180S800 60 1000 140 1180 100 1260 60"/>
+      <path d="M-50 180C150 100 280 220 480 140S800 20 1000 100 1180 60 1260 20"/>
+      <path d="M-50 420C150 340 280 460 480 380S800 260 1000 340 1180 300 1260 260"/>
+      <path d="M-50 460C150 380 280 500 480 420S800 300 1000 380 1180 340 1260 300"/>
+    </svg>
+    <div class="wrap">
+      <h1>Julia McKay</h1>
+      <p class="role">GIS, remote sensing, and natural resources</p>
+      <p class="lede">I use maps and field data to help decision-makers manage water, soil, and land. B.S. in Environmental Science, Policy, and Management from the University of Minnesota; now pursuing a master's in GIS.</p>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap about-grid">
+      <div>
+        <h2 class="section" id="about-h">About</h2>
+        <h3>Education</h3>
+        <p>I graduated from the University of Minnesota in December 2025 with a B.S. in Environmental Science, Policy, and Management and minors in GIS and Soil Science. I started my master's in GIS at the University of Minnesota in September 2026 and plan to graduate in spring 2028. My graduate coursework focuses on applying GIS to natural resources and helping decision-makers make better decisions. I have strong field data collection skills and excel at ESRI software.</p>
+        <h3 style="margin-top:1.5rem">Experience</h3>
+        <p>I have worked with natural resources from both an agricultural and a water perspective. As an undergraduate, I was a research technician for the University of Minnesota, working on studies of irrigation, nitrogen, potassium, and PFAS and how they affect plant growth. In the field season I planted, fertilized, measured, and harvested potatoes, corn, and soy. In the off-season I prepared samples for analysis and validated data to support research outcomes.</p>
+        <p>After graduating, I worked for Carver County's water management department monitoring water resources. My work was split between early-detection monitoring of invasive species and measuring the chemistry of county lakes and streams. I spent most of the summer in the water collecting data for the county board, which uses it to decide what needs attention, what can be improved, and where funding can be spared.</p>
+      </div>
+      <div>
+        <h2 class="section">Skills</h2>
+        <dl class="skills">
+          <dt>GIS and geospatial</dt>
+          <dd>ArcGIS Pro, Survey123, Field Maps, ArcGIS Online, Story Maps, data acquisition, geospatial analysis</dd>
+          <dt>Data management</dt>
+          <dd>Excel, data entry, data validation, data analysis, Python</dd>
+          <dt>Field and laboratory</dt>
+          <dd>Aquatic surveys, soil sampling, water sampling, vegetation surveys, lab safety, chemical management, work vehicle and trailer experience</dd>
+          <dt>Scientific communication</dt>
+          <dd>Scientific writing, technical reports for government employees and the public, data summaries</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-h">
+    <div class="wrap">
+      <h2 class="section" id="projects-h">Projects</h2>
+
+      <article class="project">
+        <div class="shot"><img src="images/alaska.jpg" alt="Map of vegetation change in Alaska, 2000 to 2024" onerror="this.remove()"></div>
+        <div>
+          <h3>Vegetation shift in Alaska: remote sensing analysis of shrubification (2000–2024)</h3>
+          <p>Collected and analyzed Landsat imagery to assess long-term vegetation change. Applied NDVI classification and ArcGIS Pro change detection tools to quantify land cover shifts, then produced and presented technical maps and research that tie the geospatial results to their ecological implications.</p>
+          <ul class="tags"><li>Landsat</li><li>NDVI</li><li>ArcGIS Pro</li></ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot"><img src="images/bikes-buses.jpg" alt="Map of bus stops and bike counts on the University of Minnesota campus" onerror="this.remove()"></div>
+        <div>
+          <h3>Bikes and bus stops: UMN public transportation and bike infrastructure</h3>
+          <p>Most students travel by bus and by bike, so good data can improve bike infrastructure and show how people get around. For this project I collected field data on bus stop numbers, the number of bikes at each stop, and time of day.</p>
+          <ul class="tags"><li>Field data collection</li><li>Survey123</li><li>Spatial analysis</li></ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot"><img src="images/eaw.jpg" alt="Environmental assessment worksheet for a wetland in Roseville, MN" onerror="this.remove()"></div>
+        <div>
+          <h3>Mock environmental assessment worksheets</h3>
+          <p>Completed three environmental assessment worksheets for a wetland development in Roseville, MN, each written from a different perspective: government, developers, and local citizens.</p>
+          <ul class="tags"><li>Environmental policy</li><li>Technical writing</li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 class="section" id="contact-h">Contact</h2>
+      <a class="mail" href="mailto:Jkmckay1221@gmail.com">Jkmckay1221@gmail.com</a>
+      <ul>
+        <!-- Add these when ready:
+        <li><a href="https://www.linkedin.com/in/YOUR-NAME">LinkedIn</a></li>
+        <li><a href="https://github.com/YOUR-USERNAME">GitHub</a></li>
+        -->
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; <span id="yr">2026</span> Julia McKay</div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
