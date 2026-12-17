@@ -66,6 +66,12 @@ dl.skills dd{color:#3b514f;font-size:.98rem}
 .shot{aspect-ratio:4/3;border-radius:2px;overflow:hidden;border:1px solid var(--line);
   background:repeating-radial-gradient(circle at 30% 40%,#e4eadd 0 10px,#d6dfce 10px 12px)}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
+.project-preview{display:flex;align-items:center;justify-content:center;padding:1.5rem;text-align:center;text-decoration:none;color:var(--paper);background:linear-gradient(145deg,var(--ink),var(--lake))}
+.project-preview-content{display:grid;justify-items:center;gap:.55rem}
+.project-preview-kicker{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:#d7e0d3}
+.project-preview strong{font:600 clamp(1.5rem,4vw,2.25rem)/1.1 var(--serif)}
+.project-preview-cta{margin-top:.5rem;padding:.4rem .8rem;border:1px solid rgba(242,245,239,.7);border-radius:2px;font-weight:600}
+.project-preview:hover .project-preview-cta{background:rgba(242,245,239,.15)}
 .project h3{font:600 1.5rem/1.25 var(--serif);margin-bottom:.75rem}
 .project p{color:#2f4543}
 .project-paper{display:inline-block;margin-top:1rem;padding:.45rem .8rem;border-radius:2px;background:var(--lake);color:var(--paper);font-weight:600;text-decoration:none}
@@ -151,11 +157,17 @@ footer{padding:2rem 0;font-size:.9rem;color:#4b6260}
       </article>
 
       <article class="project">
-        <div class="shot"><img src="images/IMG_0257.jpeg" alt="Map of bus stops and bike counts on the University of Minnesota campus" loading="lazy"></div>
+        <a class="shot project-preview" href="https://mckay302.github.io/xmas-lights-2026/" target="_blank" rel="noopener" aria-label="Open the Christmas Lights 2026 project website">
+          <span class="project-preview-content">
+            <span class="project-preview-kicker">Minnesota &amp; Western Wisconsin</span>
+            <strong>Christmas Lights 2026</strong>
+            <span class="project-preview-cta">Open the project website ↗</span>
+          </span>
+        </a>
         <div>
-          <h3>Bikes and Bus Stops: UMN Public Transportation and Bike Infrastructure</h3>
-          <p>Most students travel by bus and by bike, so good data can improve bike infrastructure and show how people get around. For this project I collected field data on bus stop numbers, the number of bikes at each stop, and time of day. Data was then presented to share key findings and ideas</p>
-          <ul class="tags"><li>Field data collection</li><li>Survey123</li><li>Spatial analysis</li></ul>
+          <h3>Christmas Lights 2026: Minnesota and Western Wisconsin</h3>
+          <p>Finding local Christmas lights can be a challenge because information is scattered across the internet, from Facebook to local government websites and local news agencies. This site combines all of these resources into one easy-to-use platform.</p>
+          <ul class="tags"><li>HTML</li><li>Data management</li></ul>
         </div>
       </article>
 
