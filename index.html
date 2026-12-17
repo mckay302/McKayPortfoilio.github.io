@@ -57,7 +57,7 @@ dl.skills dt:first-child{margin-top:0}
 dl.skills dd{color:#3b514f;font-size:.98rem}
 
 /* projects */
-.project{display:grid;gap:1.5rem;margin-bottom:3.5rem;grid-template-columns:1fr}
+.project{display:grid;gap:1.5rem;margin-bottom:1.5rem;grid-template-columns:1fr;padding:1.5rem;border:1px solid var(--line);border-radius:3px;background:rgba(255,255,255,.55)}
 .project:last-child{margin-bottom:0}
 @media(min-width:52rem){
   .project{grid-template-columns:1.1fr 1fr;align-items:center;gap:2.5rem}
@@ -68,6 +68,8 @@ dl.skills dd{color:#3b514f;font-size:.98rem}
 .shot img{width:100%;height:100%;object-fit:cover;display:block}
 .project h3{font:600 1.5rem/1.25 var(--serif);margin-bottom:.75rem}
 .project p{color:#2f4543}
+.project-paper{display:inline-block;margin-top:1rem;padding:.45rem .8rem;border-radius:2px;background:var(--lake);color:var(--paper);font-weight:600;text-decoration:none}
+.project-paper:hover{background:var(--ink)}
 .tags{list-style:none;padding:0;margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem}
 .tags li{font-size:.85rem;padding:.15rem .7rem;border:1px solid var(--lake);border-radius:999px;color:var(--lake)}
 
@@ -144,6 +146,7 @@ footer{padding:2rem 0;font-size:.9rem;color:#4b6260}
           <h3>Vegetation Shift in Alaska: Remote Sensing Analysis of Shrubification (2000–2024)</h3>
           <p>Collected and analyzed Landsat imagery to assess long-term vegetation change. Applied NDVI classification and ArcGIS Pro change detection tools to quantify land cover shifts, then produced and presented technical maps and research that tie the geospatial results to their ecological implications.</p>
           <ul class="tags"><li>Landsat</li><li>NDVI</li><li>ArcGIS Pro</li></ul>
+          <a class="project-paper" href="files/FNRM5462_Project_Research_Paper.pdf" target="_blank" rel="noopener">Read the research paper (PDF)</a>
         </div>
       </article>
 
