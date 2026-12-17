@@ -72,8 +72,12 @@ dl.skills dd{color:#3b514f;font-size:.98rem}
 .tags li{font-size:.85rem;padding:.15rem .7rem;border:1px solid var(--lake);border-radius:999px;color:var(--lake)}
 
 /* contact */
-.contact a.mail{font:600 clamp(1.4rem,4vw,2.2rem) var(--serif);word-break:break-all}
-.contact ul{list-style:none;padding:0;margin-top:1.25rem;display:flex;gap:1.5rem;flex-wrap:wrap}
+.resume-preview{display:block;width:100%;height:min(75vh,60rem);min-height:32rem;margin:1.5rem 0;border:1px solid var(--line);background:#fff}
+a.resume-download{display:inline-block;padding:.55rem 1rem;border-radius:2px;background:var(--lake);color:var(--paper);font-weight:600;text-decoration:none}
+a.resume-download:hover{background:var(--ink)}
+.contact-links{list-style:none;padding:0;margin-top:1.25rem;display:flex;align-items:center;justify-content:space-evenly;gap:.75rem 1.5rem;flex-wrap:wrap}
+.contact-links a{font-size:1rem;font-weight:500}
+.contact-links .mail{overflow-wrap:anywhere}
 footer{padding:2rem 0;font-size:.9rem;color:#4b6260}
 </style>
 </head>
@@ -86,6 +90,7 @@ footer{padding:2rem 0;font-size:.9rem;color:#4b6260}
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -162,11 +167,21 @@ footer{padding:2rem 0;font-size:.9rem;color:#4b6260}
     </div>
   </section>
 
+  <section id="resume" aria-labelledby="resume-h">
+    <div class="wrap">
+      <h2 class="section" id="resume-h">Resume</h2>
+      <object class="resume-preview" data="files/Resume_Fall2026.pdf" type="application/pdf" aria-label="Julia McKay resume preview">
+        <p>Resume preview is unavailable in this browser. <a href="files/Resume_Fall2026.pdf">Open the resume PDF</a>.</p>
+      </object>
+      <a class="resume-download" href="files/Resume_Fall2026.pdf" download>Download resume (PDF)</a>
+    </div>
+  </section>
+
   <section id="contact" class="contact" aria-labelledby="contact-h">
     <div class="wrap">
       <h2 class="section" id="contact-h">Contact</h2>
-      <a class="mail" href="mailto:Jkmckay1221@gmail.com">Jkmckay1221@gmail.com</a>
-      <ul>
+      <ul class="contact-links">
+        <li><a class="mail" href="mailto:Jkmckay1221@gmail.com">Jkmckay1221@gmail.com</a></li>
         <li><a href="https://www.linkedin.com/in/julia-mckay-a034b3342">LinkedIn</a></li>
         <li><a href="https://github.com/mckay302">GitHub</a></li>
       </ul>
